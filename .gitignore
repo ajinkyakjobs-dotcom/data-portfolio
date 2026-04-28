@@ -1,0 +1,34 @@
+# Virtual environment — never commit this
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment variables / secrets — NEVER commit these
+.env
+*.env
+secrets.json
+
+# OS junk
+.DS_Store           # Mac
+Thumbs.db           # Windows
+desktop.ini
+
+# IDE settings
+.vscode/settings.json
+.idea/
+
+# Data files — large files don't belong in Git
+# We'll commit the script but not the raw data
+data/*.csv
+data/*.parquet
+data/*.json
+
+# Exception: we DO want to commit the results file
+!data/analysis_results.csv
